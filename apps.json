@@ -1,0 +1,17 @@
+{
+  "name": "GP apps",
+  "identifier": "zacky.source",
+  "apps": [
+    {
+      "name": "GPNET",
+      "bundleIdentifier": "zacky.GPNET",
+      "developerName": "Zacky",
+      "version": "1.0",
+      "versionDate": "2026-05-09",
+      "downloadURL": "https://github.com/zackyyyyyy/gp-app/raw/refs/heads/main/GPNET.ipa",
+      "localizedDescription": "GPNET app",
+      "iconURL": "https://lien-vers-ton-icone.png",
+      "size": 1234567
+    }
+  ]
+}
